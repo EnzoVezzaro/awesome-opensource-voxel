@@ -10,6 +10,7 @@ A curated list of awesome **well maintained** opensource voxel tools, libraries,
 - [noa-engine](https://github.com/andyhall/noa) 📦<sup>JavaScript</sup><sub>MIT</sub> Experimental voxel game engine on top of Babylon.js.
 - [opengametools](https://github.com/jpaver/opengametools) 📦<sup>C++</sup><sub>MIT</sub> Set of unencumbered, free, lightweight, easy-to-integrate tools for use in game development
 - [vengi](https://mgerhardy.github.io/engine) 📦<sup>C++</sup><sub>MIT</sub> Feature-rich voxel game engine and tools.
+- [Vloodx](https://github.com/EnzoVezzaro/vloodx) 📦<sup>Blood</sup><sub>MIT</sub> Pre-alpha physical voxel world engine with native C SDK, CLI and local MCP server.
 - [Voxel-Core](https://github.com/ClarkThyLord/Voxel-Core) 🔌<sup>GDScript</sup><sub>MIT</sub> Voxel plugin for Godot game engine. ([demo](https://www.youtube.com/watch?v=d85DMiwnIFI&list=PLtHdpVR_yVIg-zcCmDxERhq4jh1RVxSTQ))
 - [Voxel Tools](https://github.com/Zylann/godot_voxel) 🔌<sup>C++</sup><sub>MIT</sub> [Godot module][] for voxel world building
 - [Voxelite](https://github.com/archan0621/voxelite) 📦<sup>Java</sup><sub>Apache-2.0</sub> Headless voxel engine with chunk generation hooks, world persistence, block collision and ray casting.
